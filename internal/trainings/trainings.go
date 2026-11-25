@@ -84,6 +84,6 @@ func (t Training) ActionInfo() (string, error) {
 		return "", err
 	}
 
-	return fmt.Sprintf("Тип тренировки: %s Длительность: %.2f ч. Дистанция: %.2f км. Скорость: %.2f км/ч Сожгли калорий: %.2f\n",
+	return fmt.Sprintf("Тип тренировки: %s\nДлительность: %.2f ч.\nДистанция: %.2f км.\nСкорость: %.2f км/ч\nСожгли калорий: %.2f\n",
 		t.TrainingType, t.Duration.Hours(), distance, meanSpeed, calories), nil
 }
